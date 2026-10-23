@@ -1,4 +1,4 @@
-
+**QUESTION AND ANSWER**
  SL.NO | Question | Answer | Objective | Function | Constraint |
 |-------|----------|--------|----------|-----------|-----------|
 | 1 | what type of machine is required ? | a semiautomation bubble blowing machine. | Y | | |
@@ -21,3 +21,40 @@
 | 18 | should machine be easy to clean? | yes the solution container and bubble forming parts should be easy to clean | Y | | |
 | 19 | what safety measures are required? | machine should use safe voltage and protect users from moving parts. | | | Y |
 | 20 | where can machine used ? | at birthday parties, family function and suitable events. | Y | | |
+
+Identifying client's objectives
+### Objectives
+
+| Sl no. | Objectives |
+|--------|------------|
+| 1 | A semi-automatic bubble blowing machine |
+| 2 | Portable: easy to carry from one place to another |
+| 3 | At least 50 bubbles per minute |
+| 4 | Economical to build and maintain |
+| 5 | Easy to operate: requires minimal human effort |
+| 6 | Easy to clean: solution container and bubble forming parts |
+| 7 | Can be used at birthday parties, family functions and suitable events |
+Identifying client's functions
+### Functions
+
+| Sl no. | Functions |
+|--------|-----------|
+| 1 | Produce soap bubbles for entertainment purpose |
+| 2 | Produce bubbles using soap bubble ring and airflow |
+| 3 | Blow air across the soap coated ring |
+| 4 | Switch ON/OFF using a simple switch |
+| 5 | Store soap solution in a small container attached to the machine |
+| 6 | Produce bubbles continuously while switched ON and has enough soap solution |
+
+### Constraints
+
+| Sl no. | Constraints |
+|--------|-------------|
+| 1 | Weight should be less than 2 kg |
+| 2 | Compact: approximately 1 ft x 1 ft x 1 ft or smaller |
+| 3 | Small DC motor suitable for the design |
+| 4 | Suitable low voltage DC supply |
+| 5 | Lightweight plastic or another suitable material for the body |
+| 6 | Suitable soap solution as the liquid |
+| 7 | Safe voltage and protection of users from moving parts |
+
