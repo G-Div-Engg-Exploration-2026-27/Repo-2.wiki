@@ -68,3 +68,5 @@
 
 
 5.2 SELECTED DESIGN
+
+<img width="755" height="500" alt="WhatsApp Image 2026-10-23 at 10 36 08 AM" src="https://github.com/user-attachments/assets/05ec493f-6970-416d-ab7b-751d20e35775" />
