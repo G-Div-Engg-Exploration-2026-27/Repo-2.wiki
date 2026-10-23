@@ -84,3 +84,46 @@
 
 
 <img width="1280" height="853" alt="WhatsApp Image 2026-10-23 at 10 36 42 AM" src="https://github.com/user-attachments/assets/7cb996ad-df5d-48e9-8560-24a796ee6bbb" />
+
+
+5.5 SUBSYSTEM LIST
+| SL. No. | Subsystem                    |
+|:-------:|------------------------------|
+| 1       | bubble solution handling unit |
+| 2       | bubble generation unit        |
+| 3       | airflow generation            |
+
+## Activity 3 - Interaction Details
+
+### Subsystem 1
+
+| Subsystem 1 | Subsystem 2 | Subsystem 3 |
+|-------------|:-----------:|:-----------:|
+| Spatial     | YES         | YES         |
+| Data        | NO          | NO          |
+| Material    | YES         | NO          |
+
+*Interaction Details*
+- Spatial: container placed near the ring and away from the fan and motor
+- Data: no information is exchanged
+- Material: soap solution goes from the container to the ring
+
+### Subsystem 2
+
+| Subsystem 2 | Subsystem 1 | Subsystem 3 |
+|-------------|:-----------:|:-----------:|
+| Spatial     | YES         | YES         |
+| Data        | NO          | NO          |
+| Material    | YES         | YES         |
+
+*Interaction Details*
+- Spatial: ring sits over the container and in front of the fan outlet
+- Data: the ring is the passive part so NO signal pass
+- Material: ring receives soap solution from S1 and air from S3 to form bubbles
+
+### Subsystem 3
+
+| Subsystem 3 | Subsystem 1 | Subsystem 2 |
+|-------------|:-----------:|:-----------:|
+| Spatial     | YES         | YES         |
+| Data        | NO          | NO
