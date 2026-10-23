@@ -1,30 +1,26 @@
 |SL.NO|Question|Answer|Objective|Function|Constraint|
 |-----|--------|------|---------|--------|-----------|
 |1.   | what type of machine is required ?|a semiautomation bubble blowing machine.|Y|   |    |
-|2.   | <html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--></style>
-yes, it should be easy to carry from one place to another. | Y |   |  
--- | -- | -- | --
-the weight should br less than 2 kg. |   |   | Y
-it should be compact approximately 1ft*1ft*1ft or smaller |   |   | Y
-to produce soap bubbles for entertainment purpose. |   | Y |  
-by using soap bubble ring and airflow. |   | Y |  
-a small DC motor suitable for the design. |   |   | Y
-to blow the air across the soap coated ring |   | Y |  
-using simple switch ON\OFF |   | Y |  
-a suitable low voltage DC supply |   |   | Y
-in a small container attached to the machine . |   | Y |  
-yes, while it is switched ON ,has enough soap solution. |   | Y |  
-at least 50 per minute. | Y |   |  
-lightweight plastic or another suitable material. |   |   | Y
-yes, it should be economical to build and maintain. | Y |   |  
-yes, it should be require minimal human effort. | Y |   |  
-a suitable soap solution. |   |   | Y
-yes the solution container and bubble forming parts should be easy to clean | Y |   |  
-machine should use safe voltage and protect users from moving parts. |   |   | Y
-at birthday parties, family function and suitable events. | Y |   |  
-
-<!--EndFragment-->
-</body>
-</html>
+|2.   | should the machine be portable?|yes, it should be easy to carry from one place to another.|
+ SL.NO | Question | Answer | Objective | Function | Constraint |
+|-------|----------|--------|-----------|----------|------------|
+| 1 | what type of machine is required ? | a semiautomation bubble blowing machine. | Y | | |
+| 2 | should the machine be portable | yes, it should be easy to carry from one place to another. | Y | | |
+| 3 | what should be the maximam weight of the machine ? | the weight should br less than 2 kg. | | | Y |
+| 4 | what should the approximate size of the machine? | it should be compact approximately 1ft\*1ft\*1ft or smaller | | | Y |
+| 5 | what is the main purpose of the machine? | to produce soap bubbles for entertainment purpose. | | Y | |
+| 6 | how should the bubble produced ? | by using soap bubble ring and airflow | | Y | |
+| 7 | which motor should be used? | a small DC motor suitable for the design | | | Y |
+| 8 | what is the purpose of the fan? | to blow the air across the soap coated ring | | Y | |
+| 9 | how should the machine switch ON and OFF ? | using simple switch ON/OFF | | Y | |
+| 10 | what should be the power of the source? | a suitable low voltage DC supply | | | Y |
+| 11 | where should the soap solution stored? | in a small container attached to the machine. | | Y | |
+| 12 | should the machine produce bubbles continously? | yes, while it is switched ON, has enough soap solution. | | Y | |
+| 13 | how many bubbles should be produced per minute? | at least 50 per minute. | Y | | |
+| 14 | what material should be used for the body? | lightweight plastic or another suitable material. | | | Y |
+| 15 | should machine be affordable? | yes, it should be economical to build and maintain. | Y | | |
+| 16 | should the machine be easy to operate? | yes, it should be require minimal human effort. | Y | | |
+| 17 | what type of liquid is required? | a suitable soap solution. | | | Y |
+| 18 | should machine be easy to clean? | yes the solution container and bubble forming parts should be easy to clean | Y | | |
+| 19 | what safety measures are required? | machine should use safe voltage and protect users from moving parts. | | | Y |
+| 20 | where can machine used ? | at birthday parties, family function and suitable events. | Y | | |
