@@ -1,9 +1,6 @@
-|SL.NO|Question|Answer|Objective|Function|Constraint|
-|-----|--------|------|---------|--------|-----------|
-|1.   | what type of machine is required ?|a semiautomation bubble blowing machine.|Y|   |    |
-|2.   | should the machine be portable?|yes, it should be easy to carry from one place to another.|
+
  SL.NO | Question | Answer | Objective | Function | Constraint |
-|-------|----------|--------|-----------|----------|------------|
+|-------|----------|--------|----------|-----------|-----------|
 | 1 | what type of machine is required ? | a semiautomation bubble blowing machine. | Y | | |
 | 2 | should the machine be portable | yes, it should be easy to carry from one place to another. | Y | | |
 | 3 | what should be the maximam weight of the machine ? | the weight should br less than 2 kg. | | | Y |
