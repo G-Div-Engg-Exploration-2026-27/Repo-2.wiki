@@ -46,7 +46,26 @@
 5.1 JUSTIFICATIONS FOR SCORE GIVEN
 
 
-
+| Design No. | Objective | Score Allocated | Justification for the Score |
+|:----------:|-----------|:---------------:|-----------------------------|
+| 1 | Safety | 0 | Datum |
+|   | Ease of Use | 0 | Datum |
+|   | Portability | 0 | Datum |
+|   | Use of Standard Parts | 0 | Datum |
+|   | Cost | 0 | Datum |
+| 2 | Safety | 18 | Since the motor and fan are kept away from the soap solution and the user only handles the ring, the risk of shock or spillage is much lower than the datum. |
+|   | Ease of Use | 7 | The user only has to switch the motor on and the ring forms bubbles continuously, which is easier than the datum. |
+|   | Portability | 5 | The container, ring and motor are compact and can be carried as one unit, unlike the datum. |
+|   | Use of Standard Parts | -6 | The bubble ring with holes is a custom part, so fewer standard parts are used than in the datum. |
+|   | Cost | 0 | The total cost of the components is about the same as the datum. |
+| 3 | Safety | 9 | Since the moving parts are partly covered, safety is slightly better than the datum. |
+|   | Ease of Use | -14 | Aligning the ring with the fan and refilling the solution is difficult, so it is much harder to use than the datum. |
+|   | Portability | 0 | The size and weight are the same as the datum. |
+|   | Use of Standard Parts | -6 | Some parts need to be custom made, so fewer standard parts are used than in the datum. |
+|   | Cost | 0 | The cost is the same as the datum. |
+| 4 | Safety | 0 | The safety level is equivalent to the datum. |
+|   | Ease of Use | 7 | The setup is simpler and needs fewer steps to produce bubbles than the datum. |
+|   | Portab
 
 
 
