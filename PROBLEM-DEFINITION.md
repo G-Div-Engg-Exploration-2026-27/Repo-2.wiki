@@ -35,6 +35,8 @@
 | 6 | Easy to clean: solution container and bubble forming parts |
 | 7 | Can be used at birthday parties, family functions and suitable events |
 
+**PROBLEM DEFINATION**{version 1.1}
+
 **Identifying client's functions**
 ### Functions
 
@@ -46,6 +48,8 @@
 | 4 | Switch ON/OFF using a simple switch |
 | 5 | Store soap solution in a small container attached to the machine |
 | 6 | Produce bubbles continuously while switched ON and has enough soap solution |
+
+**PROBLEM DEFINATION**{version 1.2}
 
 **Identifying client's constraints**
 ### Constraints
@@ -60,3 +64,7 @@
 | 6 | Suitable soap solution as the liquid |
 | 7 | Safe voltage and protection of users from moving parts |
 
+
+**PROBLEM DEFINATION**{version 1.3}
+
+Design a semi-automatic, lightweight, portable, economical, easy to operate and easy to clean bubble blowing machine that should be compact within the dimensions 20cm x 5cm x 10cm and weigh less than 7000gm, under a budget of Rs. 1000 within 1 months of time, can be switched ON and OFF with a simple switch, and produces at least 50 soap bubbles per minute continuously
