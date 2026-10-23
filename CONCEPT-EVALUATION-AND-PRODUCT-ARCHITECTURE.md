@@ -1,24 +1,24 @@
 **PUGH CHART**
 | Objectives      | Weights |
 |-----------------|:-------:|
-| Safety          |      |
-| Ease of use     |      |
-| Portability     |       |
-| Use of standard |       |
-| Cost            |       |
+| Safety          |   9   |
+| Ease of use     |   7   |
+| Portability     |    5   |
+| Use of standard |   6    |
+| Cost            |   3    |
 
 ## Task 2 - Pugh chart for the 4 alternative designs
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design  4|
 |-------------------|:-------:|:--------:|:--------:|:--------:|:--------:|
-| Safety            |       |       |    |   |     |
-| Ease of use       |       |     |    |    |      |
-| Portability       |       |     |     |   |    |
-| Use of standard   |       |      |    |   |    |
-| Cost              |        |     |    |     |   |
-| *Score (+)*     |         |       |         |      |        |
-| *Score (-)*     |         |      |        |       |       |
-| *Total*         |         |   |     |   |    |
+| Safety            |     9  |     DATUM  |   ++ | +  | 0    |
+| Ease of use       |  7     | DATUM    | +   | --   |  +    |
+| Portability       |     5  |   DATUM  |  +   | 0  |  0  |
+| Use of standard   |   6    |      DATUM|  -  | -  |  -  |
+| Cost              |  3      |  DATUM   |  0  |  0   |+   |
+| *Score (+)*     |         |     0  |    37     |  9    | 10       |
+| *Score (-)*     |         |   0   |    6    |    20   |  6     |
+| *Total*         |         |  0 |    31 | -11 |  4  |
 
 
 
