@@ -65,7 +65,6 @@
 |   | Cost | 0 | The cost is the same as the datum. |
 | 4 | Safety | 0 | The safety level is equivalent to the datum. |
 |   | Ease of Use | 7 | The setup is simpler and needs fewer steps to produce bubbles than the datum. |
-|   | Portab
 
 
 
