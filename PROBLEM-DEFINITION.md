@@ -36,6 +36,7 @@
 | 7 | Can be used at birthday parties, family functions and suitable events |
 
 **PROBLEM DEFINATION**{version 1.1}
+
 Design a semi-automatic, portable, economical, eco-friendly, and easy-to-use bubble-blowing machine that produces at least 50 bubbles per minute, requires minimal human effort, is easy to clean and maintain, and costs less than Rs. 5,000.
 
 **Identifying client's functions**
