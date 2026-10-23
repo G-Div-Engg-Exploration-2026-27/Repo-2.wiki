@@ -22,7 +22,7 @@
 | 19 | what safety measures are required? | machine should use safe voltage and protect users from moving parts. | | | Y |
 | 20 | where can machine used ? | at birthday parties, family function and suitable events. | Y | | |
 
-Identifying client's objectives
+**Identifying client's objectives**
 ### Objectives
 
 | Sl no. | Objectives |
@@ -34,7 +34,8 @@ Identifying client's objectives
 | 5 | Easy to operate: requires minimal human effort |
 | 6 | Easy to clean: solution container and bubble forming parts |
 | 7 | Can be used at birthday parties, family functions and suitable events |
-Identifying client's functions
+
+**Identifying client's functions**
 ### Functions
 
 | Sl no. | Functions |
@@ -46,6 +47,7 @@ Identifying client's functions
 | 5 | Store soap solution in a small container attached to the machine |
 | 6 | Produce bubbles continuously while switched ON and has enough soap solution |
 
+**Identifying client's constraints**
 ### Constraints
 
 | Sl no. | Constraints |
