@@ -17,7 +17,8 @@
 
 
 
-<img width="1280" height="853" alt="WhatsApp Image 2026-10-23 at 10 36 42 AM (1)" src="https://github.com/user-attachments/assets/1795ca57-7507-4e69-bc7a-f2fccb685f42" />
+<img width="1466" height="1600" alt="WhatsApp Image 2026-10-23 at 11 46 11 AM" src="https://github.com/user-attachments/assets/001e1cea-7c0c-4312-8543-c6b3a2a1b16f" />
+
 
 **4.3 Morphological chart**
 
@@ -25,9 +26,11 @@
 
 
 
-<img width="1280" height="853" alt="WhatsApp Image 2026-10-23 at 10 36 42 AM" src="https://github.com/user-attachments/assets/e1748f7e-dffc-4dcc-bbbc-f6b3662b9adc" />
+
+<img width="1280" height="1009" alt="morphological" src="https://github.com/user-attachments/assets/fe26c6bb-d9e3-4f7b-9236-bc4fc427f5c8" />
 
 
+**4.4 Generated concepts**
 
 
 
