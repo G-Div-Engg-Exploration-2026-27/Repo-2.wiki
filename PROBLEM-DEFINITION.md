@@ -3,8 +3,8 @@
 |-------|----------|--------|----------|-----------|-----------|
 | 1 | what type of machine is required ? | a semiautomation bubble blowing machine. | Y | | |
 | 2 | should the machine be portable | yes, it should be easy to carry from one place to another. | Y | | |
-| 3 | what should be the maximam weight of the machine ? | the weight should br less than 2 kg. | | | Y |
-| 4 | what should the approximate size of the machine? | it should be compact approximately 1ft\*1ft\*1ft or smaller | | | Y |
+| 3 | what should be the maximam weight of the machine ? | the weight should be aprox 700gm | | | Y |
+| 4 | what should the approximate size of the machine? | it should be compact approximately 20cm\*5cm\*10cm or smaller | | | Y |
 | 5 | what is the main purpose of the machine? | to produce soap bubbles for entertainment purpose. | | Y | |
 | 6 | how should the bubble produced ? | by using soap bubble ring and airflow | | Y | |
 | 7 | which motor should be used? | a small DC motor suitable for the design | | | Y |
@@ -52,8 +52,8 @@
 
 | Sl no. | Constraints |
 |--------|-------------|
-| 1 | Weight should be less than 2 kg |
-| 2 | Compact: approximately 1 ft x 1 ft x 1 ft or smaller |
+| 1 | Weight should be less than 700gm |
+| 2 | Compact: approximately 20cm x 5cm x 10cm|
 | 3 | Small DC motor suitable for the design |
 | 4 | Suitable low voltage DC supply |
 | 5 | Lightweight plastic or another suitable material for the body |
