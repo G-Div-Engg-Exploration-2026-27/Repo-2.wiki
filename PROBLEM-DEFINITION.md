@@ -52,6 +52,7 @@ Design a semi-automatic, portable, economical, eco-friendly, and easy-to-use bub
 | 6 | Produce bubbles continuously while switched ON and has enough soap solution |
 
 **PROBLEM DEFINATION**{version 1.2}
+Design a semi-automatic, portable, economical, and easy-to-use bubble-blowing machine that produces at least 50 bubbles per minute continuously, requires minimal human effort, is easy to clean and maintain, and costs less than Rs. 1000. The machine should store soap solution in a small container attached to it, blow air across the soap coated ring to produce bubbles using the ring and airflow, and be switched ON and OFF using a simple switch.
 
 **Identifying client's constraints**
 ### Constraints
