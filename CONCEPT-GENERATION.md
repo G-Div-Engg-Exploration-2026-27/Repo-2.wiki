@@ -33,6 +33,15 @@
 **4.4 Generated concepts**
 
 
+ Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|---|---|---|---|---|---|
+| 1 | Store bubble solution | Box shaped tank | Cylindrical tank | Small internal tank | Large backpack tank |
+| 2 | Generate airflow | Electric fan | Mini blower | Mini DC motor fan | Powerful blower |
+| 3 | Dip ring into solution | Motorized ring | Rotating ring | Manual ring | Motorized ring |
+| 4 | Form bubbles | Multiple bubble rings | Circular bubble ring | Single bubble ring | Multiple bubble rings |
+| 5 | Supply power | Battery | Rechargeable battery | AA batteries | Rechargeable battery |
+| 6 | Control operation | ON/OFF switch | Push-button switch | Trigger switch | Control switch |
+| 7 | Carry the machine | Portable box | Compact cylinder | Handheld grip | Shoulder straps |
 
 
 
